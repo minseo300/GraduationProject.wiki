@@ -7,7 +7,8 @@ Unlike the existing clothes recommendation service app, it is implemented as a s
 We provides virtual fitting for Musinsa store styling and user's clothes styling. You can get recommendations for 384 clothes images collected from Musinsa store.
 
 ## Smart Mirror
-The smart mirror is made of an acrylic plate with a 43-inch display and half-mirror film attached. We set it up as a cradle and fixed the webcam to the top to make a smart mirror.
+The smart mirror is made of an acrylic plate with a 43-inch display and half-mirror film attached. We set it up as a cradle and fixed the webcam to the top to make a smart mirror.  
+Front view of smart mirror | Side view of smart mirror
 ![그림1](https://user-images.githubusercontent.com/74609302/146036122-6da7331f-632b-4029-8c53-53cee75aba89.jpg)
  | ![그림2](https://user-images.githubusercontent.com/74609302/146036180-075c7735-7bb2-4b11-94f4-e8d114f2cebe.jpg)
 
