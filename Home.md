@@ -9,4 +9,5 @@ We provides virtual fitting for Musinsa store styling and user's clothes styling
 ## Smart Mirror
 The smart mirror is made of an acrylic plate with a 43-inch display and half-mirror film attached. We set it up as a cradle and fixed the webcam to the top to make a smart mirror.  
 Front view of smart mirror | Side view of smart mirror 
+---- | ---- 
 ![그림1](https://user-images.githubusercontent.com/74609302/146036619-2461f085-829c-411a-9b67-2301b63b3e12.jpg) | ![그림2](https://user-images.githubusercontent.com/74609302/146036180-075c7735-7bb2-4b11-94f4-e8d114f2cebe.jpg) 
