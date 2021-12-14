@@ -13,6 +13,8 @@ Front view of smart mirror | Side view of smart mirror
 ![그림1](https://user-images.githubusercontent.com/74609302/146036619-2461f085-829c-411a-9b67-2301b63b3e12.jpg) | ![그림2](https://user-images.githubusercontent.com/74609302/146036180-075c7735-7bb2-4b11-94f4-e8d114f2cebe.jpg) 
   
 ## Demo Screenshot
+---- | ----
+Virtual Fitting
 ![시연영상](https://user-images.githubusercontent.com/74609302/146038531-a1be1eb1-d8e8-45f5-b53b-a1bb93d5c2a5.PNG) | ![시연영상2](https://user-images.githubusercontent.com/74609302/146038514-30a68e64-f896-440c-8176-a02ef77c67b5.PNG)
 ---- | ---- 
 
