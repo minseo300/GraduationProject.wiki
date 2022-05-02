@@ -15,4 +15,27 @@ Front view of smart mirror | Side view of smart mirror
 ## Demo Screenshot for Virtual Fitting
 ![시연영상](https://user-images.githubusercontent.com/74609302/146038531-a1be1eb1-d8e8-45f5-b53b-a1bb93d5c2a5.PNG) | ![시연영상2](https://user-images.githubusercontent.com/74609302/146038514-30a68e64-f896-440c-8176-a02ef77c67b5.PNG)
 ---- | ---- 
+## API Documentation
+virtualfitting.py
+fitting(link)
+- Parameter : link of cloth virtual fitting 
+- Return : X
+
+upload_s3.py
+classify_color(image_path)
+- Parameter : path of image to upload
+- Return : color value
+
+upload_user_image(file_name,category,ID)
+- Parameter : name of image file to upload, category of image, ID of image
+- Return : X
+
+camera.py
+capture(upload)
+- Parameter : after taking a picture, to upload or not. If upload is True, then upload.
+- Return : User`s coordinate of upper body and lower body
+
+
+
+
 
