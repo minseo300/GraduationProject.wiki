@@ -35,6 +35,16 @@ capture(upload)
 - Parameter : after taking a picture, to upload or not. If upload is True, then upload.
 - Return : User`s coordinate of upper body and lower body
 
+build_CNN_model.py
+loadData(trainData_directory,classes)
+- Parameter : 
+
+cnnModel(imgSize,classes)
+- Parameter : 
+
+buildCompileModel(checkPoint_directory,imgSize)
+- Parameter : 
+
 
 
 
