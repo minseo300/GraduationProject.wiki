@@ -30,6 +30,8 @@ upload_user_image(file_name,category,ID)
 - Parameter : name of image file to upload, category of image, ID of image
 - Return : X
 
+***
+
 camera.py
 capture(upload)
 - Parameter : after taking a picture, to upload or not. If upload is True, then upload.
@@ -37,15 +39,13 @@ capture(upload)
 
 build_CNN_model.py
 loadData(trainData_directory,classes)
-- Parameter : 
+- Parameter : write the directory of training data and the number of classes
+- Return : X
 
 cnnModel(imgSize,classes)
-- Parameter : 
+- Parameter : input the size of images and the number of classes
+- Return : X
 
 buildCompileModel(checkPoint_directory,imgSize)
-- Parameter : 
-
-
-
-
-
+- Parameter : write the directory that you want to save check points and the size of images
+- Return : X
