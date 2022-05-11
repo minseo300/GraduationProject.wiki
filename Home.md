@@ -30,12 +30,12 @@ upload_user_image(file_name,category,ID)
 - Parameter : name of image file to upload, category of image, ID of image
 - Return : X
 
-***
-
 camera.py
 capture(upload)
 - Parameter : after taking a picture, to upload or not. If upload is True, then upload.
 - Return : User`s coordinate of upper body and lower body
+
+***
 
 build_CNN_model.py
 loadData(trainData_directory,classes)
