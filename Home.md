@@ -38,6 +38,7 @@ capture(upload)
 ***
 
 build_CNN_model.py
+
 loadData(trainData_directory,classes)
 - Parameter : write the directory of training data and the number of classes
 - Return : X
