@@ -17,11 +17,13 @@ Front view of smart mirror | Side view of smart mirror
 ---- | ---- 
 ## API Documentation
 virtualfitting.py
+
 fitting(link)
 - Parameter : link of cloth virtual fitting 
 - Return : X
 
 upload_s3.py
+
 classify_color(image_path)
 - Parameter : path of image to upload
 - Return : color value
@@ -31,6 +33,7 @@ upload_user_image(file_name,category,ID)
 - Return : X
 
 camera.py
+
 capture(upload)
 - Parameter : after taking a picture, to upload or not. If upload is True, then upload.
 - Return : User`s coordinate of upper body and lower body
